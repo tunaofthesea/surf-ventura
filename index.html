@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Press kit for Surf Ventura, a 1–4 player online co-op surf and island adventure by solo developer Tuna Çelik.">
+<meta property="og:title" content="Surf Ventura press kit">
+<meta property="og:description" content="A co-op adventure for 1–4 players: surf a living ocean from island to island.">
+<meta property="og:image" content="01_hero.jpg">
+<title>Surf Ventura press kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#06222e);--ink:light-dark(#0c2a36,#e6f4f7);--soft:light-dark(#4a6873,#a3c4cd);
+--sea:light-dark(#0aa6c2,#0aa6c2);--deep:light-dark(#05607a,#0b4a5e);--sand:light-dark(#fff3dc,#0c3442);--coral:light-dark(#ff6b4a,#ff8a6b);--line:light-dark(#d7e7ec,#174453)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Baloo 2","Trebuchet MS",sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:18px}
+h3{font-size:22px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--deep)}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{position:relative;min-height:min(78vh,760px);display:flex;align-items:flex-end;color:#fff;background:#05607a url(01_hero.jpg) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,40,52,0) 35%,rgba(3,40,52,.85))}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(56px,9vw,112px);font-weight:800;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+.hero p{font-size:clamp(17px,2vw,21px);max-width:44ch;margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:500}
+.facts{background:var(--sea);color:#04232d}
+.facts dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:22px 32px;margin:0}
+.facts dt{font-size:13px;font-weight:600;opacity:.75}
+.facts dd{margin:2px 0 0;font-size:17px;font-weight:600}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.cols img{width:100%;border-radius:14px;display:block}
+.feat{background:var(--sand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px}
+.grid div{border-top:3px solid var(--coral);padding-top:12px}
+.grid p{color:var(--soft);font-size:15.5px}
+.isl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px;margin-top:28px}
+.isl figure{margin:0}
+.isl img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;display:block}
+.isl figcaption{margin-top:8px;font-size:15px}
+.isl b{display:block;font-family:"Baloo 2",sans-serif;font-size:20px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}
+.gal button{all:unset;cursor:pointer;display:block;border-radius:12px;overflow:hidden;position:relative}
+.gal button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.gal img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;transition:transform .3s}
+.gal button:hover img{transform:scale(1.04)}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;color:#fff;font-size:14px;font-weight:500;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.hint{color:var(--soft);font-size:14px;margin-top:12px}
+dialog{border:0;padding:0;background:transparent;max-width:min(1400px,94vw);width:100%}
+dialog::backdrop{background:rgba(2,20,27,.9)}
+dialog img{width:100%;border-radius:10px;display:block}
+.dbar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#fff;margin-top:10px}
+.dbar button{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:8px;min-width:44px;min-height:44px;font-size:18px;cursor:pointer}
+.dbar button:focus-visible{outline:2px solid #fff}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px}
+.road div{background:var(--deep);color:#e9f8fb;border-radius:14px;padding:20px}
+.road small{font-size:13px;opacity:.8}
+.road b{display:block;font-family:"Baloo 2",sans-serif;font-size:24px;margin:2px 0 6px}
+.road p{font-size:15px;margin:0;color:#cfe9ef}
+.dev{background:var(--deep);color:#e9f8fb}
+.dev a{color:#ffd7cb}
+.dev .mail{font-size:clamp(20px,3vw,28px);font-family:"Baloo 2",sans-serif;font-weight:600;overflow-wrap:anywhere}
+footer{font-size:13px;color:var(--soft)}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.gal img{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero band">
+  <div class="wrap">
+    <h1>Surf Ventura</h1>
+    <p>A co-op adventure for 1–4 players. Friends wrecked by a storm surf across a living ocean from island to island and crack each dungeon to reach the portal that will take them home.</p>
+    <div class="tags"><span>Online co-op, 1–4 players</span><span>PC (Steam)</span><span>Early Access · May–June 2027</span></div>
+  </div>
+</header>
+
+<section class="facts band">
+  <div class="wrap">
+    <dl>
+      <div><dt>Developer</dt><dd>Tuna Çelik, solo developer</dd></div>
+      <div><dt>Based in</dt><dd>Antalya, Turkey</dd></div>
+      <div><dt>Genre</dt><dd>Co-op physics adventure: surfing, islands and dungeons</dd></div>
+      <div><dt>Players</dt><dd>1–4, online co-op with proximity voice</dd></div>
+      <div><dt>Platform</dt><dd>PC (Steam page opens with the announcement). Mac and handheld/console after 1.0</dd></div>
+      <div><dt>Engine</dt><dd>Unity 6 (URP), Netcode for GameObjects with Distributed Authority</dd></div>
+      <div><dt>Status</dt><dd>Playable from start to finish, closed playtests via Steam keys in groups of 2–4</dd></div>
+      <div><dt>Release</dt><dd>Early Access May–June 2027 · 1.0 October 2027</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap cols">
+    <div>
+      <h2>The ocean is the level</h2>
+      <p>In Surf Ventura the trip between islands is the game, not a loading screen. Waves, barrels, vortex zones and storms turn every crossing into play, and the crew surfs it together.</p>
+      <p>On land, one rope gun does it all: climb cliffs, pull yourself across gaps and grab objects. Whoever ropes an object owns it, which leads to plenty of physics comedy between friends.</p>
+      <p>Every island follows the same arc: solve the gate puzzle, crack the dungeon and blow the horn inside. The horn clears the dungeon's traps and monsters and reveals the next island. Once the crew sails on, there is no turning back.</p>
+      <p>Co-op is built in, not bolted on. One player reads a puzzle through the spyglass while another acts on it, and a fallen friend's remains can be carried back to bring them to life.</p>
+    </div>
+    <img src="03_vortex.jpg" alt="A huge whirlpool spinning in the middle of a turquoise sea" loading="lazy">
+  </div>
+</section>
+
+<section class="feat band">
+  <div class="wrap">
+    <h2>Key features</h2>
+    <div class="grid" id="feats"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Four islands, one finale in the sky</h2>
+    <p>Each biome island holds a gate puzzle, a dungeon and a horn. The journey ends with a rope-gun climb up the Mage Tower and a sunset surf down the Sky River to the End Portal.</p>
+    <div class="isl" id="isl"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="gal" id="gal"></div>
+    <p class="hint">All screenshots are taken in-game from the current build. Click a picture to see it larger.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Road to release</h2>
+    <div class="road" id="road"></div>
+  </div>
+</section>
+
+<section class="dev band">
+  <div class="wrap cols">
+    <div>
+      <h2>About the developer</h2>
+      <p>I'm Tuna Çelik, a game developer from Antalya, Turkey, with six years of game development. During the day I'm Lead Developer at BuckedGames, working on mobile games in Unity.</p>
+      <p>I've been building Surf Ventura on my own alongside my full-time job. My mechatronics engineering background shows up everywhere in the game: surfing, buoyancy, ropes and shared physics objects.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p class="mail"><a href="mailto:anutcelik@gmail.com">anutcelik@gmail.com</a></p>
+      <p>Press, playtest keys and partnership questions are welcome.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:20px">
+  <div class="wrap">Surf Ventura © 2026 Tuna Çelik. Screenshots may be used for coverage of the game.</div>
+</footer>
+
+<dialog id="dlg" aria-label="Screenshot">
+  <img id="dimg" alt="">
+  <div class="dbar"><button id="prev" aria-label="Previous screenshot">‹</button><span id="dcap"></span><button id="next" aria-label="Next screenshot">›</button><button id="close" aria-label="Close">✕</button></div>
+</dialog>
+
+<script>
+{
+const feats=[
+["Surfing is how you move","Ride waves and barrels, slingshot around whirlpools and race storms between islands."],
+["One rope gun, many verbs","Climb, pull, swing and grab. Whoever ropes an object owns it."],
+["Co-op that creates stories","1–4 friends online with proximity voice, emotes, shared puzzles and bringing fallen friends back to life."],
+["Puzzle, dungeon, horn","Gate puzzles and generated dungeons with traps, monsters and chests. Blowing the horn clears the dungeon and reveals the next island."],
+["A director-paced ocean","Wave fields, vortex zones, sudden storms, sharks, giant tentacles and a ghost pirate ship with boarding parties. Drift apart and the fear bar fills until a giant shark rises from the deep."],
+["Make it yours","Outfit colours, collectable hats and surfboards you shape and paint yourself."]];
+document.getElementById('feats').innerHTML=feats.map(f=>`<div><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
+
+const isl=[
+["07_biome_oval","Oval Island","Tropical start, pirate landings and skeletons that rise from the fog."],
+["08_biome_archipelago","Archipelago","Swamp channels with crocodiles, tentacles disguised as plants and a toxic well below."],
+["09_biome_volcano","Volcano","Lava rivers, meteors, flame tornadoes and eruptions."],
+["10_biome_glacial","Frost Island","Blizzards, a lake that freezes and melts with the weather, and a snow creature."],
+["tower_full","Mage Tower","A rope-gun climb through floors that turn in opposite directions."],
+["dreamcore","Sky River","The top hall rises into the clouds and the crew surfs home at sunset."]];
+document.getElementById('isl').innerHTML=isl.map(i=>`<figure><img src="${i[0]}.jpg" alt="${i[1]}" loading="lazy"><figcaption><b>${i[1]}</b>${i[2]}</figcaption></figure>`).join('');
+
+const shots=[
+["01_hero","Riding a barrel wave"],["barrel_bonus","Inside the barrel"],["03_vortex","A vortex mid-route"],
+["05_storm_shark","A shark lunges at a surfer"],["tentacle_slam_bonus","A tentacle slams down mid-crossing"],["14_coop_ship","Surfing away from the pirate ship"],
+["06_puzzle_spyglass","Solving a gate puzzle together"],["13_coop_climb","Roping up a cliff face"],["lightning","A lightning storm rolls in"],
+["4_islands","Islands on the horizon"],["tower_inside","Inside the Mage Tower"],["nightcore","Under the aurora"],
+["07_biome_oval","Oval Island"],["08_biome_archipelago","Archipelago"],["09_biome_volcano","Volcano"],["10_biome_glacial","Frost Island"],
+["tower_full","The Mage Tower"],["dreamcore","Sky River"]];
+const gal=document.getElementById('gal');
+gal.innerHTML=shots.map((s,i)=>`<button data-i="${i}" aria-label="Open screenshot: ${s[1]}"><img src="${s[0]}.jpg" alt="${s[1]}" loading="lazy"><span>${s[1]}</span></button>`).join('');
+
+const road=[["May–June 2027","Early Access","Finale polish, the upgrade system, player trading, final UI, sound and music."],
+["August 2027","Mid-version update","Two new biomes, new cosmetics, enemies, puzzles and community board sharing."],
+["October 2027","1.0 release","No new content: fixes and improvements guided by Early Access feedback."]];
+document.getElementById('road').innerHTML=road.map(r=>`<div><small>${r[0]}</small><b>${r[1]}</b><p>${r[2]}</p></div>`).join('');
+
+const dlg=document.getElementById('dlg'),dimg=document.getElementById('dimg'),dcap=document.getElementById('dcap');
+let cur=0;
+const show=i=>{cur=(i+shots.length)%shots.length;dimg.src=`${shots[cur][0]}.jpg`;dimg.alt=shots[cur][1];dcap.textContent=shots[cur][1];};
+gal.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);dlg.showModal();});
+document.getElementById('prev').onclick=()=>show(cur-1);
+document.getElementById('next').onclick=()=>show(cur+1);
+document.getElementById('close').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+document.addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+}
+</script>
+</body>
+</html>
