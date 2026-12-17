@@ -68,16 +68,37 @@ dialog img{width:100%;border-radius:10px;display:block}
 .dev a{color:#ffd7cb}
 .dev .mail{font-size:clamp(20px,3vw,28px);font-family:"Baloo 2",sans-serif;font-weight:600;overflow-wrap:anywhere}
 footer{font-size:13px;color:var(--soft)}
+.watch{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:999px;min-height:44px}
+.watch:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.vid{display:block;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#05607a url(01_hero.jpg) center/cover;color:#fff;text-decoration:none}
+.vid::after{content:"";position:absolute;inset:0;background:rgba(3,40,52,.45)}
+.vid .play{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--coral);display:grid;place-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.vid .play::before{content:"";margin-left:6px;border-left:26px solid #fff;border-top:16px solid transparent;border-bottom:16px solid transparent}
+.vid .vt{position:absolute;z-index:1;left:20px;bottom:16px;font-family:"Baloo 2",sans-serif;font-size:clamp(20px,3vw,28px)}
+.vid:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.vframe{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.seeds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:8px}
+.seeds h3{font-size:19px;text-align:center;margin-bottom:8px}
+.seeds .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seeds figure{margin:0}
+.seeds img{width:100%;aspect-ratio:1;border-radius:10px;display:block}
+.seeds figcaption{text-align:center;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums;margin-top:4px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px;margin-top:32px}
+.tools img{width:100%;border-radius:12px;display:block;border:1px solid var(--line);margin-top:12px}
+.tools ul{margin:0;padding-left:20px;color:var(--soft)}
+.tools li{margin-bottom:4px}
+@media(max-width:900px){.seeds{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}}
 @media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.gal img{transition:none}}
 </style>
-</head>
-<body>
+
 <header class="hero band">
   <div class="wrap">
     <h1>Surf Ventura</h1>
     <p>A co-op adventure for 1–4 players. Friends wrecked by a storm surf across a living ocean from island to island and crack each dungeon to reach the portal that will take them home.</p>
     <div class="tags"><span>Online co-op, 1–4 players</span><span>PC (Steam)</span><span>Early Access · May–June 2027</span></div>
+    <a class="watch" href="https://www.youtube.com/playlist?list=PLSBZt1KOm_T4" target="_blank" rel="noopener">▶ Watch gameplay</a>
   </div>
 </header>
 
@@ -109,6 +130,14 @@ footer{font-size:13px;color:var(--soft)}
   </div>
 </section>
 
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Gameplay video</h2>
+    <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLSBZt1KOm_T4" title="Surf Ventura gameplay video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+    <p class="hint">Unlisted YouTube playlist, open to anyone with the link: <a href="https://www.youtube.com/playlist?list=PLSBZt1KOm_T4" target="_blank" rel="noopener">youtube.com/playlist?list=PLSBZt1KOm_T4</a></p>
+  </div>
+</section>
+
 <section class="feat band">
   <div class="wrap">
     <h2>Key features</h2>
@@ -121,6 +150,27 @@ footer{font-size:13px;color:var(--soft)}
     <h2>Four islands, one finale in the sky</h2>
     <p>Each biome island holds a gate puzzle, a dungeon and a horn. The journey ends with a rope-gun climb up the Mage Tower and a sunset surf down the Sky River to the End Portal.</p>
     <div class="isl" id="isl"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>One generator, endless islands</h2>
+    <p>Every seed is a new map. A biome preset plus a seed shapes the terrain, and from Early Access the crew picks an island seed for each expedition.</p>
+    <div class="seeds" id="seeds"></div>
+    <div class="tools">
+      <div>
+        <h3>Island Generator</h3>
+        <ul><li>A biome preset plus a seed shapes the terrain</li><li>Grass, trees, rocks and the dungeon are placed in one pass</li><li>From Early Access, the crew picks an island seed for each expedition</li></ul>
+        <img src="editor_island.jpg" alt="The Island Generator editor window with a top-down island preview" loading="lazy">
+      </div>
+      <div>
+        <h3>Dungeon Editor</h3>
+        <ul><li>Rooms, traps, monsters and rope points on a grid, floor by floor</li><li>One layout, three themes: Default, Volcanic, Glacial</li></ul>
+        <img src="editor_dungeon.jpg" alt="The Dungeon Editor window with a room grid for one dungeon floor" loading="lazy">
+      </div>
+    </div>
+    <p class="hint">Island maps: heightmaps from the Island Generator with the seeds shown, colored for this page. Editor windows are real screenshots from the project.</p>
   </div>
 </section>
 
@@ -182,6 +232,9 @@ const isl=[
 ["tower_full","Mage Tower","A rope-gun climb through floors that turn in opposite directions."],
 ["dreamcore","Sky River","The top hall rises into the clouds and the crew surfs home at sunset."]];
 document.getElementById('isl').innerHTML=isl.map(i=>`<figure><img src="${i[0]}.jpg" alt="${i[1]}" loading="lazy"><figcaption><b>${i[1]}</b>${i[2]}</figcaption></figure>`).join('');
+
+const seeds=[["Oval",[88246,62911]],["Lagoon",[62637,41543]],["Volcanic",[65902,58245]],["Archipelago",[27096,62350]],["Glacial",[96542,22873]]];
+document.getElementById('seeds').innerHTML=seeds.map(s=>`<div><h3>${s[0]}</h3><div class="pair">${s[1].map(n=>`<figure><img src="seed_${n}.jpg" alt="${s[0]} island map, seed ${n}" loading="lazy"><figcaption>${n}</figcaption></figure>`).join('')}</div></div>`).join('');
 
 const shots=[
 ["01_hero","Riding a barrel wave"],["barrel_bonus","Inside the barrel"],["03_vortex","A vortex mid-route"],
