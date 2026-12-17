@@ -102,7 +102,7 @@ footer{font-size:13px;color:var(--soft)}
       <h2>The ocean is the level</h2>
       <p>In Surf Ventura the trip between islands is the game, not a loading screen. Waves, barrels, vortex zones and storms turn every crossing into play, and the crew surfs it together.</p>
       <p>On land, one rope gun does it all: climb cliffs, pull yourself across gaps and grab objects. Whoever ropes an object owns it, which leads to plenty of physics comedy between friends.</p>
-      <p>Every island follows the same arc: solve the gate puzzle, crack the dungeon and blow the horn inside. The horn clears the dungeon's traps and monsters and reveals the next island. Once the crew sails on, there is no turning back.</p>
+      <p>Every island follows the same arc: land, solve the gate puzzle, crack the dungeon and blow the horn inside. The horn clears the dungeon's traps and monsters and reveals the next island. Then the crew runs out and sails on, and there is no turning back.</p>
       <p>Co-op is built in, not bolted on. One player reads a puzzle through the spyglass while another acts on it, and a fallen friend's remains can be carried back to bring them to life.</p>
     </div>
     <img src="03_vortex.jpg" alt="A huge whirlpool spinning in the middle of a turquoise sea" loading="lazy">
@@ -193,9 +193,9 @@ const shots=[
 const gal=document.getElementById('gal');
 gal.innerHTML=shots.map((s,i)=>`<button data-i="${i}" aria-label="Open screenshot: ${s[1]}"><img src="${s[0]}.jpg" alt="${s[1]}" loading="lazy"><span>${s[1]}</span></button>`).join('');
 
-const road=[["May–June 2027","Early Access","Finale polish, the upgrade system, player trading, final UI, sound and music."],
+const road=[["May–June 2027","Early Access","Finale polish, the upgrade system, seeded islands (pick an island seed for each expedition), player trading, final UI, sound and music."],
 ["August 2027","Mid-version update","Two new biomes, new cosmetics, enemies, puzzles and community board sharing."],
-["October 2027","1.0 release","No new content: fixes and improvements guided by Early Access feedback."]];
+["October 2027","1.0 release","A new race mode and Terminal Island customization, plus fixes and improvements guided by Early Access feedback."]];
 document.getElementById('road').innerHTML=road.map(r=>`<div><small>${r[0]}</small><b>${r[1]}</b><p>${r[2]}</p></div>`).join('');
 
 const dlg=document.getElementById('dlg'),dimg=document.getElementById('dimg'),dcap=document.getElementById('dcap');
